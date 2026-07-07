@@ -1,19 +1,17 @@
 import { docId, docListener } from "../../lib/docId.js";
-import { listener } from "../../lib/listener.js";
+import { updateElement } from "../../lib/updateElement.js";
 
 export default function home() {
   let counter = 0;
 
   setTimeout(() => {
-    const counterSpan = docId("counterSpan");
-
     function plusCounter() {
       counter++;
-      counterSpan.innerHTML = counter;
+      updateElement({ id: "counterSpan", data: counter });
     }
     function minusCounter() {
       counter--;
-      counterSpan.innerHTML = counter;
+      updateElement({ id: "counterSpan", data: counter });
     }
 
     const plusBtn = docListener({ id: "plusBtn", action: () => plusCounter() });

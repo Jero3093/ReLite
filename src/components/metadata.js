@@ -5,6 +5,7 @@ export default function metadata({ title }) {
     <meta name="description"
         content="Esta es una version lite de react, que consiste en no usar dependencias o paquetes que relenticen la ejecucion de la aplicacion.">
     <meta name="keywords" content="react web page">
+    <link rel="stylesheet" href="../../styles.css">
     <title>${title}</title>
     `;
 }

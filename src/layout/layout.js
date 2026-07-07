@@ -1,9 +1,10 @@
 import home from "../app/home/home.js";
+import nav from "../components/nav.js";
 
 export default function layout() {
   return `
-    <main>
-      <h1>Hello World from ReLite V0.1</h1>
+    <main class="mainContainer">
+      ${nav()}
       ${home()}
     </main>
     `;

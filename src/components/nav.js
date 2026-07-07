@@ -4,7 +4,7 @@ export default function nav() {
   return `
         <nav class="nav">
             ${logoSvg}
-            <h1>ReLite - V0.1</h1>
+            <h1><span>Re</span>Lite - V0.1</>
         </nav>
     `;
 }

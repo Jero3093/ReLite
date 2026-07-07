@@ -21,5 +21,11 @@ body {
     display: flex;
     flex-direction: row;
     align-items: center;
-    gap: 15px;
+    gap: 5px;
+}
+.nav h1 {
+    color: #0F6E56;
+}
+.nav h1 span {
+    color: #D85A30;
 }

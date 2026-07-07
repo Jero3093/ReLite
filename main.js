@@ -6,11 +6,8 @@ const body = docId("body");
 const head = docId("head");
 
 const loadRoot = () => {
-  const metaElements = metadata({ title: "ReLite" });
-  const bodyLayout = layout();
-
-  head.innerHTML = metaElements;
-  body.innerHTML = bodyLayout;
+  head.innerHTML = metadata({ title: "ReLite" });
+  body.innerHTML = layout();
 };
 
 window.onload = loadRoot();
